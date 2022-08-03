@@ -18,7 +18,9 @@ on the [ARS GitHub](https://github.com/USDA-ARS-NWRC).
 * Extract 6th-hour forecast; script: [extract_precip.sh](https://github.com/UofU-Cryosphere/isnoda/blob/master/scripts/HRRR/extract_precip.sh)
 * Run Katana; script: [katana.slurm](https://github.com/UofU-Cryosphere/isnoda/blob/master/scripts/katana/katana.slurm)
 * Run first day of water year: script: [run_first_day.sh](https://github.com/UofU-Cryosphere/isnoda/blob/master/scripts/iSnobal/run_first_day.sh)
-* Run model: script: [iSnobal.slurm](https://github.com/UofU-Cryosphere/isnoda/blob/master/scripts/iSnobal/iSnobal.slurm) 
+* Run model: script: [iSnobal.slurm](https://github.com/UofU-Cryosphere/isnoda/blob/master/scripts/iSnobal/iSnobal.slurm)
+* Compact SMRF output for faster analysis; script: [iSnobal-SMRF.slurm](https://github.com/UofU-Cryosphere/isnoda/blob/master/scripts/iSnobal/iSnobal-SMRF.slurm)
+* Use SMRF linker for possible model re-runs: script: [SMRF_linker.sh](https://github.com/UofU-Cryosphere/isnoda/blob/master/scripts/iSnobal/SMRF_linker.sh)
 
 
 ## Steps in current development:
