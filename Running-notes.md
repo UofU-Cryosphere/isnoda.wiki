@@ -54,19 +54,19 @@ on the [ARS GitHub](https://github.com/USDA-ARS-NWRC).
   ~/skiles-group1/erw_isnobal/wy2022/erw \
   ~/skiles-group1/SMESHR/net_HRRR/wy2022;
 ```
-* Copy base model run output folder structure
-```bash
-find run* -type d -exec mkdir -p ../erw_hrrr_solar/{} \;
-```
-* Link the generated `net_solar.nc` and `cloud_factor.nc` to the output location for each day (`runYYYYMMDD`); script: `HRRR_linker.sh`
-* Execute model with `ERW_solar_albedo` branch
 
 ### For MODIS albedo
 * Extract albedo from MODIS; prepare file cropped to model domain
 * Generate `net_solar.nc` from HRRR DSWRF and MODIS albedo
+
+
+### Final steps for both (SMRF and MODIS)
 * Copy base model run output folder structure
 ```bash
 find run* -type d -exec mkdir -p ../erw_hrrr_solar/{} \;
 ```
 * Link the generated `net_solar.nc` and `cloud_factor.nc` to the output location for each day (`runYYYYMMDD`); script: `HRRR_linker.sh`
+```bash
+/uufs/chpc.utah.edu/common/home/u1135435/isnoda/scripts/smeshr/HRRR_linker.sh "run202207*" ~/skiles-group1/SMESHR/net_HRRR/wy2022/net_dswrf.MST net_solar.nc
+```
 * Execute model with `ERW_solar_albedo` branch
